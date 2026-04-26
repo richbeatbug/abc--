@@ -1,0 +1,435 @@
+# Base module CMakeLists.txt
+
+#------------------------------------------------------------------------------
+# Base/ABC
+#------------------------------------------------------------------------------
+abc_add_library(abc_base_abc OBJECT
+    SOURCES
+    abc/abcAig.c
+    abc/abcBarBuf.c
+    abc/abcBlifMv.c
+    abc/abcCheck.c
+    abc/abcDfs.c
+    abc/abcFanio.c
+    abc/abcFanOrder.c
+    abc/abcFunc.c
+    abc/abcHie.c
+    abc/abcHieCec.c
+    abc/abcHieGia.c
+    abc/abcHieNew.c
+    abc/abcLatch.c
+    abc/abcLib.c
+    abc/abcMinBase.c
+    abc/abcNames.c
+    abc/abcNetlist.c
+    abc/abcNtk.c
+    abc/abcObj.c
+    abc/abcRefs.c
+    abc/abcShow.c
+    abc/abcSop.c
+    abc/abcUtil.c
+    abc/abc_.c
+)
+
+#------------------------------------------------------------------------------
+# Base/ABCI
+#------------------------------------------------------------------------------
+abc_add_library(abc_base_abci OBJECT
+    SOURCES
+    abci/abc.c
+    abci/abcAttach.c
+    abci/abcAuto.c
+    abci/abcBalance.c
+    abci/abcBc2.c
+    abci/abcBg.c
+    abci/abcBl.c
+    abci/abcBlast.c
+    abci/abcBoote.c
+    abci/abcBr.c
+    abci/abcBread.c
+    abci/abcBsat.c
+    abci/abcBt.c
+    abci/abcBtd.c
+    abci/abcBtk.c
+    abci/abcCe3.c
+    abci/abcConv.c
+    abci/abcDec.c
+    abci/abcErs.c
+    abci/abcFsec.c
+    abci/abcFsim.c
+    abci/abcGen.c
+    abci/abcHybrid.c
+    abci/abcIsop.c
+    abci/abcKissat.c
+    abci/abcLana.c
+    abci/abcLib2.c
+    abci/abcLoad.c
+    abci/abcMfs.c
+    abci/abcMux.c
+    abci/abcNpn.c
+    abci/abcOneHot.c
+    abci/abcPar.c
+    abci/abcPerm.c
+    abci/abcPo2.c
+    abci/abcPrint.c
+    abci/abcQbf.c
+    abci/abcRarity.c
+    abci/abcReauth.c
+    abci/abcResyn.c
+    abci/abcRetime.c
+    abci/abcSave.c
+    abci/abcScale.c
+    abci/abcShow.c
+    abci/abcStr.c
+    abci/abcSyn.c
+    abci/abcTable.c
+    abci/abcTime.c
+    abci/abcUnfold.c
+    abci/abcUtil.c
+)
+
+#------------------------------------------------------------------------------
+# Base/CMD
+#------------------------------------------------------------------------------
+abc_add_library(abc_base_cmd OBJECT
+    SOURCES
+    cmd/cmdApi.c
+    cmd/cmdAttr.c
+    cmd/cmdBar.c
+    cmd/cmdBridge.c
+    cmd/cmdComm.c
+    cmd/cmdDbg.c
+    cmd/cmdExec.c
+    cmd/cmdFile.c
+    cmd/cmdFlow.c
+    cmd/cmdHist.c
+    cmd/cmdOpt.c
+    cmd/cmdPara.c
+    cmd/cmdSeq.c
+    cmd/cmdStat.c
+    cmd/cmdTree.c
+    cmd/cmdUtil.c
+)
+
+#------------------------------------------------------------------------------
+# Base/IO
+#------------------------------------------------------------------------------
+abc_add_library(abc_base_io OBJECT
+    SOURCES
+    io/abcAbs.c
+    io/abcAiger.c
+    io/ioAux.c
+    io/ioBench.c
+    io/ioBlif.c
+    io/ioBook.c
+    io/ioCell.c
+    io/ioCom.c
+    io/ioEspresso.c
+    io/ioFbp.c
+    io/ioFit.c
+    io/ioFormat.c
+    io/ioGds.c
+    io/ioGenlib.c
+    io/ioIsc.c
+    io/ioJson.c
+    io/ioLibrary.c
+    io/ioLights.c
+    io/ioPLA.c
+    io/ioReadBlif.c
+    io/ioReadBox.c
+    io/ioReadEdif.c
+    io/ioReadEscapes.c
+    io/ioReadVerilog.c
+    io/ioStg.c
+    io/ioVerilog.c
+    io/ioVliw.c
+    io/ioWriteBlif.c
+    io/ioWriteBox.c
+    io/ioWriteCnf.c
+    io/ioWriteEdif.c
+    io/ioWriteEqn.c
+    io/ioWriteGvhd.c
+    io/ioWriteSeq.c
+    io/ioWriteTruth.c
+    io/ioWriteVerilog.c
+    io/ioWriteVlogtb.c
+    io/ioWriteVvcd.c
+    io/ioWvtb.c
+)
+
+#------------------------------------------------------------------------------
+# Base/Main
+#------------------------------------------------------------------------------
+abc_add_library(abc_base_main OBJECT
+    SOURCES
+    main/main.c
+    main/mainFrame.c
+    main/mainInit.c
+    main/mainLib.c
+    main/mainReal.c
+    main/mainUtils.c
+    main/libSupport.c
+)
+
+#------------------------------------------------------------------------------
+# Base/Other subdirectories
+#------------------------------------------------------------------------------
+abc_add_library(abc_base_acb OBJECT
+    SOURCES
+    acb/acbAbs.c
+    acb/acbApi.c
+    acb/acbCut.c
+    acb/acbFlow.c
+    acb/acbLib.c
+    acb/acbMan.c
+    acb/acbStr.c
+    acb/acbTiming.c
+)
+
+abc_add_library(abc_base_bac OBJECT
+    SOURCES
+    bac/bacAbc.c
+    bac/bacAbs.c
+    bac/bacApi.c
+    bac/bacBen.c
+    bac/bacBlif.c
+    bac/bacCan.c
+    bac/bacCln.c
+    bac/bacCom.c
+    bac/bacConv.c
+    bac/bacDup.c
+    bac/bacFin.c
+    bac/bacFlow.c
+    bac/bacHier.c
+    bac/bacInt.c
+    bac/bacLib.c
+    bac/bacMan.c
+    bac/bacNet.c
+    bac/bacPath.c
+    bac/bacPeek.c
+    bac/bacPoke.c
+    bac/bacProcs.c
+    bac/bacRead.c
+    bac/bacReconv.c
+    bac/bacSim.c
+    bac/bacStart.c
+    bac/bacSto.c
+    bac/bacStr.c
+    bac/bacTim.c
+    bac/bacTxi.c
+    bac/bacUtil.c
+    bac/bacVecc.c
+    bac/bacVer.c
+    bac/bacWord.c
+)
+
+abc_add_library(abc_base_cba OBJECT
+    SOURCES
+    cba/cbaApi.c
+    cba/cbaBr.c
+    cba/cbaCec.c
+    cba/cbaCom.c
+    cba/cbaConfig.c
+    cba/cbaDfs.c
+    cba/cbaDup.c
+    cba/cbaFlow.c
+    cba/cbaHie.c
+    cba/cbaLib.c
+    cba/cbaMan.c
+    cba/cbaMerge.c
+    cba/cbaNtk.c
+    cba/cbaPeel.c
+    cba/cbaPf.c
+    cba/cbaResolve.c
+    cba/cbaRule.c
+    cba/cbaSeq.c
+    cba/cbaStore.c
+    cba/cbaStr.c
+    cba/cbaTiming.c
+)
+
+abc_add_library(abc_base_exor OBJECT
+    SOURCES
+    exor/exorBasis.c
+    exor/exorBuild.c
+    exor/exorCompile.c
+    exor/exorCompute.c
+    exor/exorEval.c
+    exor/exorMatch.c
+    exor/exorPerm.c
+    exor/exorReduce.c
+    exor/exorSimp.c
+    exor/exorSpan.c
+    exor/exorSweep.c
+    exor/exorTable.c
+)
+
+abc_add_library(abc_base_pla OBJECT
+    SOURCES
+    pla/pla.c
+    pla/plaArray.c
+    pla/plaBlif.c
+    pla/plaComm.c
+    pla/plaCube.c
+    pla/plaEcho.c
+    pla/plaEspresso.c
+    pla/plaFact.c
+    pla/plaFault.c
+    pla/plaGen.c
+    pla/plaInt.c
+    pla/plaOp.c
+    pla/plaOrder.c
+    pla/plaPair.c
+    pla/plaRead.c
+    pla/plaSet.c
+    pla/plaSparse.c
+    pla/plaSplit.c
+    pla/plaUtil.c
+    pla/plaWrite.c
+)
+
+abc_add_library(abc_base_test OBJECT
+    SOURCES
+    test/test.c
+    test/testAbc.c
+    test/testBit.c
+    test/testBmc.c
+    test/testCex.c
+    test/testCirc.c
+    test/testDss.c
+    test/testGen.c
+    test/testGia.c
+    test/testHash.c
+    test/testInt.c
+    test/testLex.c
+    test/testLoad.c
+    test/testLoadCex.c
+    test/testMap.c
+    test/testMf.c
+    test/testNtk.c
+    test/testOpt.c
+    test/testPerl.c
+    test/testProof.c
+    test/testRet.c
+    test/testSat.c
+    test/testSeq.c
+    test/testSim.c
+    test/testSop.c
+    test/testStr.c
+    test/testSuper.c
+    test/testTim.c
+    test/testTruth.c
+    test/testUtil.c
+)
+
+abc_add_library(abc_base_ver OBJECT
+    SOURCES
+    ver/verAntispec.c
+    ver/verBlack.c
+    ver/verCheck.c
+    ver/verCompat.c
+    ver/verConvert.c
+    ver/verDbg.c
+    ver/verDef.c
+    ver/verDelay.c
+    ver/verDesign.c
+    ver/verDsgnUtil.c
+    ver/verDump.c
+    ver/verEcho.c
+    ver/verFlop.c
+    ver/verGenerator.c
+    ver/verGlobal.c
+    ver/verHier.c
+    ver/verLib.c
+    ver/verLiberty.c
+    ver/verLoad.c
+    ver/verMerge.c
+    ver/verModule.c
+    ver/verParam.c
+    ver/verParser.c
+    ver/verPort.c
+    ver/verPrint.c
+    ver/verRead.c
+    ver/verSample.c
+    ver/verScope.c
+    ver/verSpecial.c
+    ver/verStmt.c
+    ver/verStr.c
+    ver/verTask.c
+    ver/verTree.c
+    ver/verType.c
+    ver/verUtil.c
+    ver/verVal.c
+    ver/verWire.c
+)
+
+abc_add_library(abc_base_wlc OBJECT
+    SOURCES
+    wlc/wlcAbs.c
+    wlc/wlcApi.c
+    wlc/wlcAig.c
+    wlc/wlcBdd.c
+    wlc/wlcBlif.c
+    wlc/wlcCba.c
+    wlc/wlcCfg.c
+    wlc/wlcComb.c
+    wlc/wlcCom.c
+    wlc/wlcCut.c
+    wlc/wlcDfs.c
+    wlc/wlcDup.c
+    wlc/wlcFlow.c
+    wlc/wlcGia.c
+    wlc/wlcMan.c
+    wlc/wlcMf.c
+    wlc/wlcNtk.c
+    wlc/wlcPrint.c
+    wlc/wlcRarity.c
+    wlc/wlcResyn.c
+    wlc/wlcSat.c
+    wlc/wlcSeq.c
+    wlc/wlcSolve.c
+    wlc/wlcSplit.c
+    wlc/wlcStr.c
+    wlc/wlcSuper.c
+    wlc/wlcTim.c
+    wlc/wlcUtil.c
+)
+
+abc_add_library(abc_base_wln OBJECT
+    SOURCES
+    wln/wlnApi.c
+    wln/wlnBuild.c
+    wln/wlnCells.c
+    wln/wlnCut.c
+    wln/wlnDecompose.c
+    wln/wlnExfo.c
+    wln/wlnExtract.c
+    wln/wlnInt.c
+    wln/wlnLib.c
+    wln/wlnMerge.c
+    wln/wlnPrint.c
+    wln/wlnRead.c
+    wln/wlnStat.c
+    wln/wlnUtil.c
+    wln/wlnWrite.c
+)
+
+#------------------------------------------------------------------------------
+# Combine all base submodules into single object library
+#------------------------------------------------------------------------------
+add_library(abc_base OBJECT)
+target_sources(abc_base PRIVATE
+    $<TARGET_OBJECTS:abc_base_abc>
+    $<TARGET_OBJECTS:abc_base_abci>
+    $<TARGET_OBJECTS:abc_base_cmd>
+    $<TARGET_OBJECTS:abc_base_io>
+    $<TARGET_OBJECTS:abc_base_acb>
+    $<TARGET_OBJECTS:abc_base_bac>
+    $<TARGET_OBJECTS:abc_base_cba>
+    $<TARGET_OBJECTS:abc_base_exor>
+    $<TARGET_OBJECTS:abc_base_pla>
+    $<TARGET_OBJECTS:abc_base_test>
+    $<TARGET_OBJECTS:abc_base_ver>
+    $<TARGET_OBJECTS:abc_base_wlc>
+    $<TARGET_OBJECTS:abc_base_wln>
+)

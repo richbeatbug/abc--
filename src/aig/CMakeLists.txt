@@ -1,0 +1,306 @@
+# AIG module CMakeLists.txt
+
+#------------------------------------------------------------------------------
+# AIG/Aig
+#------------------------------------------------------------------------------
+abc_add_library(abc_aig_aig OBJECT
+    SOURCES
+    src/aig/aig/aigCheck.c
+    src/aig/aig/aigCanon.c
+    src/aig/aig/aigCuts.c
+    src/aig/aig/aigDfs.c
+    src/aig/aig/aigDup.c
+    src/aig/aig/aigFanout.c
+    src/aig/aig/aigFrames.c
+    src/aig/aig/aigInter.c
+    src/aig/aig/aigJust.c
+    src/aig/aig/aigMan.c
+    src/aig/aig/aigMem.c
+    src/aig/aig/aigMffc.c
+    src/aig/aig/aigObj.c
+    src/aig/aig/aigOper.c
+    src/aig/aig/aigOrder.c
+    src/aig/aig/aigPack.c
+    src/aig/aig/aigPart.c
+    src/aig/aig/aigPartReg.c
+    src/aig/aig/aigPartSat.c
+    src/aig/aig/aigRepr.c
+    src/aig/aig/aigRet.c
+    src/aig/aig/aigRetF.c
+    src/aig/aig/aigScl.c
+    src/aig/aig/aigShow.c
+    src/aig/aig/aigSplit.c
+    src/aig/aig/aigTable.c
+    src/aig/aig/aigTiming.c
+    src/aig/aig/aigTruth.c
+    src/aig/aig/aigTsim.c
+    src/aig/aig/aigUtil.c
+    src/aig/aig/aigWin.c
+)
+
+#------------------------------------------------------------------------------
+# AIG/GIA (Generalized Inverter Graph)
+#------------------------------------------------------------------------------
+abc_add_library(abc_aig_gia OBJECT
+    SOURCES
+    src/aig/gia/gia.c
+    src/aig/gia/giaAig.c
+    src/aig/gia/giaAgi.c
+    src/aig/gia/giaAiger.c
+    src/aig/gia/giaAigerExt.c
+    src/aig/gia/giaBalAig.c
+    src/aig/gia/giaBalLut.c
+    src/aig/gia/giaBalMap.c
+    src/aig/gia/giaBidec.c
+    src/aig/gia/giaBsFind.c
+    src/aig/gia/giaCCof.c
+    src/aig/gia/giaCex.c
+    src/aig/gia/giaClp.c
+    src/aig/gia/giaCof.c
+    src/aig/gia/giaCone.c
+    src/aig/gia/giaCSatOld.c
+    src/aig/gia/giaCSat.c
+    src/aig/gia/giaCSat2.c
+    src/aig/gia/giaCSat3.c
+    src/aig/gia/giaCSatP.c
+    src/aig/gia/giaCTas.c
+    src/aig/gia/giaCut.c
+    src/aig/gia/giaDecs.c
+    src/aig/gia/giaDeep.c
+    src/aig/gia/giaDfs.c
+    src/aig/gia/giaDup.c
+    src/aig/gia/giaEdge.c
+    src/aig/gia/giaEmbed.c
+    src/aig/gia/giaEnable.c
+    src/aig/gia/giaEquiv.c
+    src/aig/gia/giaEra.c
+    src/aig/gia/giaEra2.c
+    src/aig/gia/giaEsop.c
+    src/aig/gia/giaExist.c
+    src/aig/gia/giaFalse.c
+    src/aig/gia/giaFanout.c
+    src/aig/gia/giaForce.c
+    src/aig/gia/giaFrames.c
+    src/aig/gia/giaFront.c
+    src/aig/gia/giaFx.c
+    src/aig/gia/giaGen.c
+    src/aig/gia/giaGig.c
+    src/aig/gia/giaGlitch.c
+    src/aig/gia/giaHash.c
+    src/aig/gia/giaIf.c
+    src/aig/gia/giaIff.c
+    src/aig/gia/giaIiff.c
+    src/aig/gia/giaIso.c
+    src/aig/gia/giaIso2.c
+    src/aig/gia/giaIso3.c
+    src/aig/gia/giaJf.c
+    src/aig/gia/giaKf.c
+    src/aig/gia/giaLf.c
+    src/aig/gia/giaLutCas.c
+    src/aig/gia/giaMf.c
+    src/aig/gia/giaMan.c
+    src/aig/gia/giaMem.c
+    src/aig/gia/giaMfs.c
+    src/aig/gia/giaMini.c
+    src/aig/gia/giaMinLut.c
+    src/aig/gia/giaMinLut2.c
+    src/aig/gia/giaMulFind.c
+    src/aig/gia/giaMulFind3.c
+    src/aig/gia/giaMuxes.c
+    src/aig/gia/giaNf.c
+    src/aig/gia/giaOf.c
+    src/aig/gia/giaPack.c
+    src/aig/gia/giaPat.c
+    src/aig/gia/giaPat2.c
+    src/aig/gia/giaPf.c
+    src/aig/gia/giaQbf.c
+    src/aig/gia/giaReshape1.c
+    src/aig/gia/giaReshape2.c
+    src/aig/gia/giaResub.c
+    src/aig/gia/giaResub2.c
+    src/aig/gia/giaResub3.c
+    src/aig/gia/giaResub6.c
+    src/aig/gia/giaRetime.c
+    src/aig/gia/giaRex.c
+    src/aig/gia/giaRrr.cpp
+    src/aig/gia/giaSatEdge.c
+    src/aig/gia/giaSatLE.c
+    src/aig/gia/giaSatLut.c
+    src/aig/gia/giaSatMap.c
+    src/aig/gia/giaSatoko.c
+    src/aig/gia/giaSatSyn.c
+    src/aig/gia/giaSat3.c
+    src/aig/gia/giaScl.c
+    src/aig/gia/giaScript.c
+    src/aig/gia/giaShow.c
+    src/aig/gia/giaShrink.c
+    src/aig/gia/giaShrink6.c
+    src/aig/gia/giaShrink7.c
+    src/aig/gia/giaSif.c
+    src/aig/gia/giaSim.c
+    src/aig/gia/giaSim2.c
+    src/aig/gia/giaSimBase.c
+    src/aig/gia/giaSort.c
+    src/aig/gia/giaSpeedup.c
+    src/aig/gia/giaSplit.c
+    src/aig/gia/giaStg.c
+    src/aig/gia/giaStoch.c
+    src/aig/gia/giaStr.c
+    src/aig/gia/giaSupMin.c
+    src/aig/gia/giaSupp.c
+    src/aig/gia/giaSupps.c
+    src/aig/gia/giaSweep.c
+    src/aig/gia/giaSweeper.c
+    src/aig/gia/giaSwitch.c
+    src/aig/gia/giaTim.c
+    src/aig/gia/giaTis.c
+    src/aig/gia/giaTransduction.cpp
+    src/aig/gia/giaTranStoch.c
+    src/aig/gia/giaTruth.c
+    src/aig/gia/giaTsim.c
+    src/aig/gia/giaTtopt.cpp
+    src/aig/gia/giaUnate.c
+    src/aig/gia/giaUtil.c
+    src/aig/gia/giaBound.c
+    src/aig/gia/giaDecGraph.cpp
+)
+
+#------------------------------------------------------------------------------
+# AIG/SAIG
+#------------------------------------------------------------------------------
+abc_add_library(abc_aig_saig OBJECT
+    SOURCES
+    src/aig/saig/saigAbort.c
+    src/aig/saig/saigAnd.c
+    src/aig/saig/saigBen.c
+    src/aig/saig/saigBox.c
+    src/aig/saig/saigCone.c
+    src/aig/saig/saigCut.c
+    src/aig/saig/saigDfs.c
+    src/aig/saig/saigDup.c
+    src/aig/saig/saigExt.c
+    src/aig/saig/saigFan.c
+    src/aig/saig/saigFlow.c
+    src/aig/saig/saigFrame.c
+    src/aig/saig/saigGen.c
+    src/aig/saig/saigIO.c
+    src/aig/saig/saigIslands.c
+    src/aig/saig/saigMan.c
+    src/aig/saig/saigOut.c
+    src/aig/saig/saigSaw.c
+    src/aig/saig/saigSim.c
+    src/aig/saig/saigStat.c
+    src/aig/saig/saigStr.c
+    src/aig/saig/saigSwitch.c
+    src/aig/saig/saigTFic.c
+    src/aig/saig/saigTim.c
+    src/aig/saig/saigUtil.c
+    src/aig/saig/saigVis.c
+)
+
+#------------------------------------------------------------------------------
+# AIG/HOP
+#------------------------------------------------------------------------------
+abc_add_library(abc_aig_hop OBJECT
+    SOURCES
+    src/aig/hop/hopAig.c
+    src/aig/hop/hopApi.c
+    src/aig/hop/hopDag.c
+    src/aig/hop/hopDfis.c
+    src/aig/hop/hopEquiv.c
+    src/aig/hop/hopFill.c
+    src/aig/hop/hopFlow.c
+    src/aig/hop/hopMan.c
+    src/aig/hop/hopMf.c
+    src/aig/hop/hopRatio.c
+    src/aig/hop/hopRarity.c
+    src/aig/hop/hopRet.c
+    src/aig/hop/hopSim.c
+    src/aig/hop/hopStoch.c
+    src/aig/hop/hopUtils.c
+)
+
+#------------------------------------------------------------------------------
+# AIG/IOA
+#------------------------------------------------------------------------------
+abc_add_library(abc_aig_ioa OBJECT
+    SOURCES
+    src/aig/ioa/ioaApi.c
+    src/aig/ioa/ioaAig.c
+    src/aig/ioa/ioaBit.c
+    src/aig/ioa/ioaBox.c
+    src/aig/ioa/ioaCut.c
+    src/aig/ioa/ioaDump.c
+    src/aig/ioa/ioaEng.c
+    src/aig/ioa/ioaFlop.c
+    src/aig/ioa/ioaGia.c
+    src/aig/ioa/ioaIslands.c
+    src/aig/ioa/ioaMan.c
+    src/aig/ioa/ioaOut.c
+    src/aig/ioa/ioaSeq.c
+    src/aig/ioa/ioaSim.c
+    src/aig/ioa/ioaStoch.c
+    src/aig/ioa/ioaUtil.c
+)
+
+#------------------------------------------------------------------------------
+# AIG/IVY
+#------------------------------------------------------------------------------
+abc_add_library(abc_aig_ivy OBJECT
+    SOURCES
+    src/aig/ivy/ivyApi.c
+    src/aig/ivy/ivyAig.c
+    src/aig/ivy/ivyBit.c
+    src/aig/ivy/ivyCut.c
+    src/aig/ivy/ivyDup.c
+    src/aig/ivy/ivyEqu.c
+    src/aig/ivy/ivyFca.c
+    src/aig/ivy/ivyFlow.c
+    src/aig/ivy/ivyGen.c
+    src/aig/ivy/ivyGia.c
+    src/aig/ivy/ivyIslands.c
+    src/aig/ivy/ivyMan.c
+    src/aig/ivy/ivyMf.c
+    src/aig/ivy/ivyNf.c
+    src/aig/ivy/ivySeq.c
+    src/aig/ivy/ivySim.c
+    src/aig/ivy/ivyStr.c
+    src/aig/ivy/ivyUtil.c
+)
+
+#------------------------------------------------------------------------------
+# AIG/MINIAIG
+#------------------------------------------------------------------------------
+abc_add_library(abc_aig_miniaig OBJECT
+    SOURCES
+    src/aig/miniaig/maigBlk.c
+    src/aig/miniaig/maigCho.c
+    src/aig/miniaig/maigCut.c
+    src/aig/miniaig/maigDec.c
+    src/aig/miniaig/maigDup.c
+    src/aig/miniaig/maigEqn.c
+    src/aig/miniaig/maigFill.c
+    src/aig/miniaig/maigGen.c
+    src/aig/miniaig/maigInt.c
+    src/aig/miniaig/maigIO.c
+    src/aig/miniaig/maigLib.c
+    src/aig/miniaig/maigMan.c
+    src/aig/miniaig/maigOpt.c
+    src/aig/miniaig/maigPro.c
+    src/aig/miniaig/maigStr.c
+    src/aig/miniaig/maigUtil.c
+)
+
+#------------------------------------------------------------------------------
+# Combine all AIG submodules
+#------------------------------------------------------------------------------
+add_library(abc_aig OBJECT)
+target_sources(abc_aig PRIVATE
+    $<TARGET_OBJECTS:abc_aig_aig>
+    $<TARGET_OBJECTS:abc_aig_gia>
+    $<TARGET_OBJECTS:abc_aig_saig>
+    $<TARGET_OBJECTS:abc_aig_hop>
+    $<TARGET_OBJECTS:abc_aig_ioa>
+    $<TARGET_OBJECTS:abc_aig_ivy>
+    $<TARGET_OBJECTS:abc_aig_miniaig>
+)
